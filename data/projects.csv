@@ -1,0 +1,32 @@
+Project_id,Project_name,Timespan,Budget,Status
+2001,Project Alpha,6 months,500000.0,Created
+2002,Project Beta,12 months,750000.0,Created
+2003,Project Gamma,8 months,600000.0,Created
+2004,Project Delta,10 months,650000.0,In Progress
+2005,Project Epsilon,4 months,300000.0,In Progress
+2006,Project Zeta,9 months,700000.0,Completed
+2007,Project Eta,5 months,350000.0,In Progress
+2008,Project Theta,11 months,800000.0,Completed
+2009,Project Iota,7 months,550000.0,Completed
+2010,Project Kappa,6 months,400000.0,On Hold
+2011,Python App,1 month,12000.0,In Progress
+3000,Payroll Revamp,6 months,4400000.0,Completed
+3001,Customer Portal,6 months,4500000.0,Completed
+3002,Data Warehouse,3 months,3000000.0,In Progress
+3003,Mobile App,4 months,5600000.0,Created
+3004,CRM Migration,18 months,5700000.0,On Hold
+3005,Cloud Cost Review,9 months,1750000.0,Completed
+3006,Brand Refresh,6 months,3750000.0,Delayed
+3007,Sales Analytics,18 months,3050000.0,On Hold
+3008,Compliance Audit,9 months,1000000.0,On Hold
+3009,Office Expansion,12 months,2850000.0,Created
+3010,Chatbot Pilot,3 months,5300000.0,Completed
+3011,Vendor Onboarding,18 months,2400000.0,Completed
+3012,Security Hardening,9 months,3800000.0,On Hold
+3013,Recruitment Drive,3 months,850000.0,In Progress
+3014,ERP Upgrade,6 months,3750000.0,Completed
+3015,Market Research,4 months,3400000.0,In Progress
+3016,Supply Chain Study,6 months,4150000.0,In Progress
+3017,Training Platform,6 months,3150000.0,In Progress
+3018,Website Redesign,12 months,500000.0,In Progress
+3019,Fraud Detection,4 months,3400000.0,Created

@@ -1,0 +1,6 @@
+streamlit>=1.46
+mysql-connector-python>=9.0
+pandas>=2.2
+numpy>=1.26
+altair>=5.0
+bcrypt>=4.2

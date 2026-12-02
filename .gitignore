@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local secrets
+.streamlit/secrets.toml
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
